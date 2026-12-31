@@ -28,7 +28,6 @@ python main.py
 ---
 
 ## 🚀 Available on Agensi
-
 **Name That LLM – AI Text Forensics Dashboard** is now live on the Agensi Marketplace!
 
 This project is available as an AI Skill that helps identify the likely source Large Language Model (LLM) behind a given text sample.
