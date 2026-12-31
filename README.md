@@ -24,3 +24,26 @@ Python, Tkinter, Pandas, NumPy, Scikit-learn, TF-IDF, Logistic Regression
 ```bash
 pip install pandas numpy scikit-learn
 python main.py
+
+---
+
+## 🚀 Available on Agensi
+
+**Name That LLM – AI Text Forensics Dashboard** is now live on the Agensi Marketplace!
+
+This project is available as an AI Skill that helps identify the likely source Large Language Model (LLM) behind a given text sample.
+
+### 🔗 Explore the Skill
+
+[View Name That LLM on Agensi](https://www.agensi.io/skills/name-that-llm)
+
+### Key Highlights
+- Supports 18 LLM categories.
+- Uses Word and Character TF-IDF features.
+- Powered by Logistic Regression.
+- Provides Top 3 predicted results.
+- Includes a simple and user-friendly interface.
+
+**Try it out and share your feedback!**
+
+
