@@ -24,6 +24,7 @@ Python, Tkinter, Pandas, NumPy, Scikit-learn, TF-IDF, Logistic Regression
 ```bash
 pip install pandas numpy scikit-learn
 python main.py
+```
 
 ---
 
@@ -45,4 +46,11 @@ This project is available as an AI Skill that helps identify the likely source L
 
 **Try it out and share your feedback!**
 
+## 🚀 Live Demo
 
+### Name That LLM – AI Text Forensics Dashboard
+
+<img width="955" height="490" alt="Screenshot 2026-12-31 093140" src="https://github.com/user-attachments/assets/7906c156-ab6b-49fa-b746-c3a5423cf3cb" />
+
+
+🔗 [Explore on Agensi Marketplace](https://www.agensi.io/skills/name-that-llm)
