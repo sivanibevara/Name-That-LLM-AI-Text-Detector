@@ -54,3 +54,15 @@ This project is available as an AI Skill that helps identify the likely source L
 
 
 🔗 [Explore on Agensi Marketplace](https://www.agensi.io/skills/name-that-llm)
+
+## 👩‍💻 Author
+
+**Bevara Sivani**
+
+MCA Student | Aspiring Full Stack Developer
+
+GitHub: https://github.com/sivanibevara
+
+## 🤝 Feedback
+
+Suggestions and feedback are welcome!
